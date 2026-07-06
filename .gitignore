@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+
+# Generated data (CSV files from simulator)
+*.csv
+!demo_*.csv          # Optional: keep small demo files if you want
+!requirements*.txt   # Keep small text files
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Models (large files)
+*.h5
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Docker / temporary files
+.dockerignore
+*.pid
